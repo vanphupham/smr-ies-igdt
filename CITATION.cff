@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Bi-layer scheduling of an integrated energy system with small modular reactors"
+type: software
+authors:
+  - {family-names: Phu, given-names: Pham Van}
+preferred-citation:
+  type: article
+  title: "Multi-Objective Energy Management for an Integrated Energy System With Small Modular Reactors Considering Uncertainty"
+  authors:
+    - {family-names: Phu, given-names: Pham Van}
+    - {family-names: Huy, given-names: Truong Hoang Bao}
+    - {family-names: Le, given-names: Tien-Dat}
+    - {family-names: Le, given-names: Tien Dung}
+    - {family-names: Park, given-names: Seongkeun}
+    - {family-names: Kim, given-names: Daehee}
+  journal: "International Journal of Energy Research"
+  volume: 2026
+  start: 1046502
+  year: 2026
+  doi: 10.1155/er/1046502
